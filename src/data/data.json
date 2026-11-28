@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-896",
+    "youtubeId": "VGU3rbyWFTQ",
+    "title": "Scientists Found Something Impossible at the Trinity Test Site.",
+    "coreQuestion": "What impossible material was discovered at the Trinity Test Site and what does it reveal about the first atomic bomb blast?",
+    "channel": "SciShow",
+    "category": "Chemistry",
+    "difficulty": "Intermediate",
+    "duration": "14 min",
+    "concepts": [
+      "Trinitite",
+      "Quasicrystals",
+      "Nuclear Fallout",
+      "Isotopic Analysis"
+    ],
+    "description": "This video investigates the bizarre materials formed during the world's first nuclear detonation in New Mexico. It breaks down the chemical and physical anomaly known as quasicrystals discovered within the radioactive glass left behind at ground zero.",
+    "takeaway": "Extreme energy events like nuclear explosions can synthesize materials with forbidden atomic symmetries that do not naturally occur under normal geological conditions."
+  },
+  {
     "id": "stem-895",
     "youtubeId": "ViT2FOEr6EI",
     "title": "This Object Defies Common Sense - Numberphile",
