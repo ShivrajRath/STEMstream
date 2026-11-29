@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-897",
+    "youtubeId": "t81DrYDi3As",
+    "title": "Can a roll of tape really make X-rays?",
+    "coreQuestion": "How does peeling adhesive tape under vacuum conditions generate X-ray radiation?",
+    "channel": "Veritasium",
+    "category": "Physics",
+    "difficulty": "Intermediate",
+    "duration": "16 min",
+    "concepts": [
+      "Triboluminescence",
+      "Tribocharging",
+      "Field Emission",
+      "Bremsstrahlung"
+    ],
+    "description": "This video investigates how peeling pressure-sensitive adhesive tape inside a vacuum chamber generates intense electrostatic charge separation. The resulting micro-discharges accelerate electrons to sufficient energies to produce X-ray photons upon impact with the surface.",
+    "takeaway": "Peeling adhesive tape in a vacuum causes rapid triboelectric charge separation, creating electric fields strong enough to accelerate electrons into generating X-rays."
+  },
+  {
     "id": "stem-896",
     "youtubeId": "VGU3rbyWFTQ",
     "title": "Scientists Found Something Impossible at the Trinity Test Site.",
