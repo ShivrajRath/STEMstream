@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-898",
+    "youtubeId": "U-RBNbr5TYA",
+    "title": "Claude is Detecting Exoplanets?!",
+    "coreQuestion": "Can artificial intelligence models like Claude be effectively used to detect and analyze exoplanets?",
+    "channel": "Cool Worlds",
+    "category": "Space",
+    "difficulty": "Intermediate",
+    "duration": "16 min",
+    "concepts": [
+      "Exoplanet detection",
+      "Machine learning in astronomy",
+      "Transit photometry",
+      "Large language models"
+    ],
+    "description": "This video explores the intersection of advanced artificial intelligence and astrophysics, specifically testing whether cutting-edge AI models can assist researchers in identifying exoplanets from photometric data. It demonstrates how machine learning is rapidly changing the methodology of astronomical discovery.",
+    "takeaway": "Artificial intelligence is becoming an indispensable tool for processing massive astronomical datasets, opening new pathways for exoplanet discovery."
+  },
+  {
     "id": "stem-897",
     "youtubeId": "t81DrYDi3As",
     "title": "Can a roll of tape really make X-rays?",
