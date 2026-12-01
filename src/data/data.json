@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-899",
+    "youtubeId": "HU1a4raE8JI",
+    "title": "Drinkable Deep Sea Water: 18 Months Later",
+    "coreQuestion": "Can deep-sea water extraction provide a scalable, energy-efficient solution to the global freshwater crisis?",
+    "channel": "Undecided with Matt Ferrell",
+    "category": "Emerging Technology",
+    "difficulty": "Intermediate",
+    "duration": "14 min",
+    "concepts": [
+      "Desalination",
+      "Deep Ocean Water (DOW)",
+      "Ocean Thermal Energy Conversion",
+      "Reverse Osmosis"
+    ],
+    "description": "Matt Ferrell follows up on offshore deep-sea water technology to evaluate how pilot projects have evolved over 18 months of real-world testing. The episode breaks down the mechanical systems used to draw ultra-pure, cold seawater from ocean depths and turn it into potable water. It also weighs the high capital expenditures and energy requirements against the ecological advantages over traditional coastal desalination.",
+    "takeaway": "Tapping deep ocean water offers an ecologically cleaner path to fresh water, but scaling it depends heavily on pairing it with renewable energy and reducing offshore infrastructure costs."
+  },
+  {
     "id": "stem-898",
     "youtubeId": "U-RBNbr5TYA",
     "title": "Claude is Detecting Exoplanets?!",
