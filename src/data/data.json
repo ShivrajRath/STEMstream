@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-900",
+    "youtubeId": "jDa0PE8k-5o",
+    "title": "The three fruits puzzle",
+    "coreQuestion": "Why does a deceptively simple algebraic puzzle involving three fruits require high-powered number theory and elliptic curves to solve?",
+    "channel": "3Blue1Brown",
+    "category": "Math",
+    "difficulty": "Deep Dive",
+    "duration": "24 min",
+    "concepts": [
+      "Diophantine Equations",
+      "Elliptic Curves",
+      "Weierstrass Form",
+      "Number Theory"
+    ],
+    "description": "Grant Sanderson dissects a viral math puzzle that asks for positive whole-number solutions to a simple-looking fruit equation. The video shows how transforming the problem into the geometry of elliptic curves reveals why the smallest integer solution has hundreds of digits.",
+    "takeaway": "Simple arithmetic equations can mask profound geometric structures whose smallest solutions explode into astronomical magnitudes."
+  },
+  {
     "id": "stem-899",
     "youtubeId": "HU1a4raE8JI",
     "title": "Drinkable Deep Sea Water: 18 Months Later",
