@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-901",
+    "youtubeId": "WBFBGBg5Myk",
+    "title": "The Moon Is Shrinking",
+    "coreQuestion": "Why is the Moon gradually shrinking, and how does this geological activity impact future space missions?",
+    "channel": "Astrum",
+    "category": "Space",
+    "difficulty": "Intermediate",
+    "duration": "16 min",
+    "concepts": [
+      "thermal contraction",
+      "thrust faults",
+      "shallow moonquakes",
+      "lunar regolith"
+    ],
+    "description": "As the Moon's interior slowly cools over millions of years, its crust shrinks and buckles, creating visible thrust faults across the surface. This structural shift generates long-lasting shallow moonquakes and potential terrain instability near the lunar south pole. The video examines how these newly discovered seismic risks affect site selection for NASA's Artemis program.",
+    "takeaway": "The Moon is geologically active and slowly shrinking as its interior cools, posing unique seismic challenges for long-term human structures."
+  },
+  {
     "id": "stem-900",
     "youtubeId": "jDa0PE8k-5o",
     "title": "The three fruits puzzle",
