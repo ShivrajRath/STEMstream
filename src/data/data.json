@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-902",
+    "youtubeId": "_opk2rZzUEg",
+    "title": "The Flaw in This Nuclear Fusion Breakthrough",
+    "coreQuestion": "Why does net energy gain in nuclear fusion experiments fail to translate into practical electrical power generation?",
+    "channel": "Real Engineering",
+    "category": "Emerging Technology",
+    "difficulty": "Deep Dive",
+    "duration": "18 min",
+    "concepts": [
+      "Q-factor",
+      "Wall-plug efficiency",
+      "Tritium breeding ratio",
+      "Inertial confinement"
+    ],
+    "description": "This video analyzes recent experimental milestones in nuclear fusion and highlights the critical distinction between plasma energy gain and system-wide wall-plug efficiency. It breaks down laser power losses, heat engine conversion limits, and neutron damage constraints that currently prevent fusion reactors from powering the grid.",
+    "takeaway": "Achieving scientific breakeven inside a plasma target is only the first step; commercial fusion power requires a total facility net gain that overcomes massive driver inefficiencies and balance-of-plant energy costs."
+  },
+  {
     "id": "stem-901",
     "youtubeId": "WBFBGBg5Myk",
     "title": "The Moon Is Shrinking",
