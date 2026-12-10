@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-903",
+    "youtubeId": "O32UbLK1Zug",
+    "title": "Who Survived the Great Dying – and Why",
+    "coreQuestion": "What physiological and ecological traits allowed a select few animal lineages to survive Earth's greatest mass extinction?",
+    "channel": "PBS Eons",
+    "category": "Biology",
+    "difficulty": "Intermediate",
+    "duration": "11 min",
+    "concepts": [
+      "Permian-Triassic extinction",
+      "disaster taxa",
+      "fossorial adaptations",
+      "metabolic tolerance"
+    ],
+    "description": "The video explores the aftermath of the Great Dying, investigating how a tiny fraction of vertebrate and invertebrate life endured catastrophic runaway greenhouse conditions. By analyzing fossil evidence of resilient organisms like Lystrosaurus, it demonstrates the specific behavioral and anatomical advantages—such as burrowing and generalist feeding—that enabled survival. It concludes by showing how these few survivors established the evolutionary blueprint for all subsequent terrestrial ecosystems.",
+    "takeaway": "Surviving global ecological collapse depends far less on size or dominance than on metabolic flexibility, dietary generalization, and the ability to exploit shelter."
+  },
+  {
     "id": "stem-902",
     "youtubeId": "_opk2rZzUEg",
     "title": "The Flaw in This Nuclear Fusion Breakthrough",
