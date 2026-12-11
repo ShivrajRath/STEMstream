@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-904",
+    "youtubeId": "FRxrnyYaNuc",
+    "title": "16 ants on a circle",
+    "coreQuestion": "How does reframing elastic collisions as passing through reveal the hidden periodic order of interacting particles?",
+    "channel": "3Blue1Brown",
+    "category": "Math",
+    "difficulty": "Intermediate",
+    "duration": "19 min",
+    "concepts": [
+      "Elastic collisions",
+      "Permutation cycles",
+      "Phase space",
+      "State recurrence"
+    ],
+    "description": "Grant Sanderson examines a classic math puzzle involving 16 ants moving along a circular loop that instantly reverse direction upon collision. By switching perspectives to treat the ants as ghosts that pass through each other while exchanging identities, the seemingly chaotic motion resolves into a neat periodic cycle. The video demonstrates how an insightful change of coordinates turns a complicated dynamical system into an easily solvable counting problem.",
+    "takeaway": "Reframing collisions as particles passing through one another uncovers simple periodic invariants hidden beneath complex collective interactions."
+  },
+  {
     "id": "stem-903",
     "youtubeId": "O32UbLK1Zug",
     "title": "Who Survived the Great Dying – and Why",
