@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-905",
+    "youtubeId": "OQ1oaTbHDVA",
+    "title": "The Mistake That Made Graphene Even Weirder",
+    "coreQuestion": "How did an accidental laboratory variation reveal unexpected electronic and chemical behaviors in graphene?",
+    "channel": "SciShow",
+    "category": "Chemistry",
+    "difficulty": "Intermediate",
+    "duration": "11 min",
+    "concepts": [
+      "graphene",
+      "allotropes",
+      "electronic band structure",
+      "magic-angle twisting"
+    ],
+    "description": "This video dives into the experimental discovery and structural quirks of graphene, focusing on how a minor misstep during fabrication unmasked novel quantum and chemical phenomena. It explains how rotating layers of carbon lattices creates moiré patterns that radically alter the material's conductive properties. Viewers are guided through the underlying solid-state chemistry and what these bizarre behaviors mean for the future of 2D nanomaterials.",
+    "takeaway": "Minor structural misalignments in two-dimensional carbon lattices can fundamentally alter their electronic properties, transforming ordinary graphene into a platform for exotic physics and tunable chemistry."
+  },
+  {
     "id": "stem-904",
     "youtubeId": "FRxrnyYaNuc",
     "title": "16 ants on a circle",
