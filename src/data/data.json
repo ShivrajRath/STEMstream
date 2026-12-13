@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-906",
+    "youtubeId": "mkxTZFecvJU",
+    "title": "This Atom Is About To Change Our Understanding of Physics",
+    "coreQuestion": "How could laser manipulation of thorium-229 reveal shifts in the fundamental constants of nature?",
+    "channel": "PBS Space Time",
+    "category": "Physics",
+    "difficulty": "Deep Dive",
+    "duration": "16 min",
+    "concepts": [
+      "Thorium-229 isomer",
+      "Nuclear clock",
+      "Fine-structure constant",
+      "Frequency comb"
+    ],
+    "description": "Matt O'Dowd explores breakthroughs in driving the ultra-low-energy nuclear transition of thorium-229 with ultraviolet lasers. The video details how probing an atomic nucleus directly rather than orbital electrons provides unprecedented immunity to external electromagnetic noise. It also explains how this technology could detect minute temporal drifts in the fundamental constants of the Standard Model.",
+    "takeaway": "Bridging quantum optics and nuclear physics with thorium-229 enables nuclear clocks sensitive enough to test whether nature's fundamental constants are truly constant."
+  },
+  {
     "id": "stem-905",
     "youtubeId": "OQ1oaTbHDVA",
     "title": "The Mistake That Made Graphene Even Weirder",
