@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-907",
+    "youtubeId": "UuHNCME6KAY",
+    "title": "JWST’s Stunning New Image of the Orion Nebula",
+    "coreQuestion": "What does the James Webb Space Telescope's imagery of the Orion Nebula reveal about star and planet formation?",
+    "channel": "Astrum",
+    "category": "Space",
+    "difficulty": "Intermediate",
+    "duration": "14 min",
+    "concepts": [
+      "protoplanetary disks",
+      "stellar nursery",
+      "infrared astronomy",
+      "free-floating planetary objects"
+    ],
+    "description": "The video examines high-resolution infrared views of the Orion Nebula captured by the James Webb Space Telescope, cutting through dense dust clouds to observe young stars. It highlights newly resolved structures in the nebula, including protoplanetary disks and mysterious Jupiter-mass binary objects drifting outside traditional solar systems.",
+    "takeaway": "Infrared space observatories allow astronomers to peer inside active stellar nurseries, revealing unexpected classes of planetary-mass objects and the violent processes shaping nascent star systems."
+  },
+  {
     "id": "stem-906",
     "youtubeId": "mkxTZFecvJU",
     "title": "This Atom Is About To Change Our Understanding of Physics",
