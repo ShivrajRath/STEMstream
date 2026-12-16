@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-908",
+    "youtubeId": "WH4E2UaiTiQ",
+    "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
+    "coreQuestion": "How can an underwater siphon pipe prevent catastrophic eutrophication in a deep alpine lake?",
+    "channel": "Practical Engineering",
+    "category": "Engineering",
+    "difficulty": "Intermediate",
+    "duration": "17 min",
+    "concepts": [
+      "Hypolimnetic withdrawal",
+      "Thermal stratification",
+      "Eutrophication",
+      "Siphon hydraulics"
+    ],
+    "description": "Grady investigates the civil and environmental engineering intervention preserving Lake Bled from ecological collapse. Through scaled demonstrations and historical case analysis, the video reveals how an underwater pipe system continuously draws out dense, oxygen-depleted bottom water. It highlights how passive hydraulic designs can manage water quality in deep stratified basins without relying on massive mechanical pumping.",
+    "takeaway": "Clever exploitation of natural hydrostatic pressure and thermal layering allows engineers to rehabilitate fragile lake ecosystems using passive hydraulic siphoning."
+  },
+  {
     "id": "stem-907",
     "youtubeId": "UuHNCME6KAY",
     "title": "JWST’s Stunning New Image of the Orion Nebula",
