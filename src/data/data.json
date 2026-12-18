@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-909",
+    "youtubeId": "j2OwxOGwadU",
+    "title": "This solution defies* expectations",
+    "coreQuestion": "Why does a seemingly simple mathematical problem lead to a solution that completely defies intuition?",
+    "channel": "3Blue1Brown",
+    "category": "Math",
+    "difficulty": "Intermediate",
+    "duration": "24 min",
+    "concepts": [
+      "Geometric Intuition",
+      "Optimization",
+      "Counterintuitive Proofs",
+      "Visualizing Calculus"
+    ],
+    "description": "Grant Sanderson presents a mathematical puzzle where standard intuition leads to incorrect assumptions. By changing perspective and leveraging geometric representations, the video reveals how a complex problem collapses into a strikingly elegant solution. The step-by-step visual proof illustrates why deeper mathematical structure often hidden beneath surface-level physics or geometry.",
+    "takeaway": "Counterintuitive math problems often become clear when reframed using visual and geometric representations."
+  },
+  {
     "id": "stem-908",
     "youtubeId": "WH4E2UaiTiQ",
     "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
