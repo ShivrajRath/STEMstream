@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-910",
+    "youtubeId": "Y9BXKvJU6yQ",
+    "title": "How Many Bagels Would It Take To Kill You?",
+    "coreQuestion": "At what chemical threshold do everyday dietary components like sodium, carbohydrates, and water become acutely toxic to the human body?",
+    "channel": "SciShow",
+    "category": "Chemistry",
+    "difficulty": "Foundational",
+    "duration": "11 min",
+    "concepts": [
+      "median lethal dose (LD50)",
+      "hypernatremia",
+      "osmotic pressure",
+      "toxicology"
+    ],
+    "description": "SciShow investigates the biochemical limits of the human digestive and circulatory systems when confronted with massive quantities of common food. The episode breaks down the chemical toxicity of high-intake carbohydrates, salt, and water, contrasting physical stomach capacity with physiological poisoning thresholds. Viewers get a clear demonstration of how fundamental principles of toxicology and osmotic balance govern even seemingly harmless foods.",
+    "takeaway": "Virtually any chemical substance, even essential macronutrients and salt, has a lethal dose determined by toxicity thresholds and osmotic balance in human cells."
+  },
+  {
     "id": "stem-909",
     "youtubeId": "j2OwxOGwadU",
     "title": "This solution defies* expectations",
