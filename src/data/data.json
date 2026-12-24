@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-911",
+    "youtubeId": "dmiHcM3XVXo",
+    "title": "Why the tiny arms, T. rex?",
+    "coreQuestion": "Why did Tyrannosaurus rex evolve such disproportionately small forelimbs?",
+    "channel": "PBS Eons",
+    "category": "Biology",
+    "difficulty": "Intermediate",
+    "duration": "12 min",
+    "concepts": [
+      "Vestigial structures",
+      "Allometry",
+      "Biomechanical trade-offs",
+      "Theropod evolution"
+    ],
+    "description": "This episode investigates the long-standing evolutionary mystery behind Tyrannosaurus rex's short forelimbs and explores leading scientific hypotheses regarding their functional purpose. It examines anatomical trade-offs between skull size, neck musculature, and arm reduction across giant theropod lineages.",
+    "takeaway": "The reduction of T. rex's arms was an evolutionary trade-off that allowed natural selection to favor a massive head with devastating bite force."
+  },
+  {
     "id": "stem-910",
     "youtubeId": "Y9BXKvJU6yQ",
     "title": "How Many Bagels Would It Take To Kill You?",
