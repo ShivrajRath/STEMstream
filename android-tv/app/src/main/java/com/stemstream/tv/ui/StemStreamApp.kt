@@ -108,12 +108,6 @@ fun StemStreamApp() {
         }
     }
 
-    // Playback is the watched signal, exactly like the website: from here the
-    // video is filed under Watched instead of the main rails.
-    LaunchedEffect(playerVideo?.id) {
-        playerVideo?.let { personal.markWatched(it.id) }
-    }
-
     BackHandler(enabled = currentTab != Tab.Home) {
         currentTab = Tab.Home
     }
@@ -215,6 +209,7 @@ fun StemStreamApp() {
         playerVideo?.let { playing ->
             VideoPlayerScreen(
                 video = playing,
+                onWatched = { personal.markWatched(playing.id) },
                 onClose = { playerVideo = null },
             )
         }

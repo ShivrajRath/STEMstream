@@ -128,12 +128,9 @@ export default function App() {
           // Fullscreen is a nice-to-have; never block playback on it.
         });
       }
-      // Opening the player is the "watched" signal. From then on the video is
-      // filed under Watched instead of the main collection.
-      markWatched(video.id);
       setSelectedVideo(video);
     },
-    [tvMode, markWatched],
+    [tvMode],
   );
 
   const closeVideo = useCallback(() => {
@@ -155,6 +152,12 @@ export default function App() {
     (video) => toggleWatched(video.id),
     [toggleWatched],
   );
+
+  // A video is filed under Watched once half of it has played, not when the
+  // player opens.
+  const markSelectedWatched = useCallback(() => {
+    if (selectedVideo) markWatched(selectedVideo.id);
+  }, [selectedVideo, markWatched]);
 
   const changeSearch = useCallback((value) => {
     setSearchQuery(value);
@@ -284,7 +287,7 @@ export default function App() {
       ? {
           title: 'Nothing watched yet',
           message:
-            'A video moves here as soon as you play it, so the main collection stays focused on what is next.',
+            'A video moves here once you have watched half of it, so the main collection stays focused on what is next.',
         }
       : watchedIds.length > 0
         ? {
@@ -525,6 +528,7 @@ export default function App() {
           watched={watched.has(selectedVideo.id)}
           onToggleSaved={toggleSavedVideo}
           onToggleWatched={toggleWatchedVideo}
+          onWatched={markSelectedWatched}
         />
       )}
     </div>

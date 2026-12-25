@@ -51,8 +51,13 @@ function buildEmbedUrl(youtubeId) {
   return `https://www.youtube-nocookie.com/embed/${youtubeId}?${params.toString()}`;
 }
 
-function VideoEmbed({ videoId, title, className }) {
+function VideoEmbed({ videoId, title, className, onProgress }) {
   const iframeRef = useRef(null);
+  const onProgressRef = useRef(onProgress);
+
+  useEffect(() => {
+    onProgressRef.current = onProgress;
+  }, [onProgress]);
 
   useEffect(() => {
     const iframe = iframeRef.current;
@@ -60,16 +65,24 @@ function VideoEmbed({ videoId, title, className }) {
 
     let cancelled = false;
 
-    const hideCaptions = () => {
+    const post = (message) => {
       if (cancelled) return;
-      iframe.contentWindow?.postMessage(
-        JSON.stringify({
-          event: 'command',
-          func: 'unloadModule',
-          args: ['captions'],
-        }),
-        '*',
-      );
+      iframe.contentWindow?.postMessage(JSON.stringify(message), '*');
+    };
+
+    const hideCaptions = () => {
+      post({
+        event: 'command',
+        func: 'unloadModule',
+        args: ['captions'],
+      });
+    };
+
+    // The iframe only reports its clock after it is told who is listening.
+    // The first message can land before the embedded player is ready, so it is
+    // sent again on load, on ready and on a slow timer.
+    const listen = () => {
+      post({ event: 'listening', id: videoId, channel: 'widget' });
     };
 
     const handleMessage = (event) => {
@@ -85,16 +98,32 @@ function VideoEmbed({ videoId, title, className }) {
 
       if (payload?.event === 'onReady' || payload?.event === 'initialDelivery') {
         hideCaptions();
+        listen();
+      }
+
+      if (payload?.event === 'infoDelivery' && payload.info) {
+        const currentTime = Number(payload.info.currentTime);
+        const duration = Number(payload.info.duration);
+        if (Number.isFinite(currentTime) && Number.isFinite(duration) && duration > 0) {
+          onProgressRef.current?.(currentTime / duration);
+        }
       }
     };
 
     window.addEventListener('message', handleMessage);
-    iframe.addEventListener('load', hideCaptions);
+    const handleLoad = () => {
+      hideCaptions();
+      listen();
+    };
+    iframe.addEventListener('load', handleLoad);
+    listen();
+    const listenTimer = window.setInterval(listen, 2000);
 
     return () => {
       cancelled = true;
+      window.clearInterval(listenTimer);
       window.removeEventListener('message', handleMessage);
-      iframe.removeEventListener('load', hideCaptions);
+      iframe.removeEventListener('load', handleLoad);
     };
   }, [videoId]);
 
@@ -119,8 +148,10 @@ export default function ModalPlayer({
   watched = false,
   onToggleSaved,
   onToggleWatched,
+  onWatched,
 }) {
   const dialogRef = useRef(null);
+  const watchedReportedRef = useRef(null);
   const detailsRef = useRef(null);
   const closeButtonRef = useRef(null);
   const showDetailsRef = useRef(false);
@@ -131,6 +162,19 @@ export default function ModalPlayer({
 
   const meta = getCategoryMeta(video.category);
   const CategoryIcon = meta.icon;
+
+  // Report the watch once playback passes the halfway mark. A manual toggle
+  // afterwards is not overridden by later progress reports.
+  const handleProgress = useCallback(
+    (fraction) => {
+      if (!onWatched || watchedReportedRef.current === video.id) return;
+      if (fraction >= 0.5) {
+        watchedReportedRef.current = video.id;
+        onWatched();
+      }
+    },
+    [onWatched, video.id],
+  );
 
   useEffect(() => {
     showDetailsRef.current = showDetails;
@@ -436,6 +480,7 @@ export default function ModalPlayer({
               videoId={video.youtubeId}
               title={video.title}
               className="absolute inset-0 h-full w-full border-0"
+              onProgress={handleProgress}
             />
           </div>
 
@@ -548,6 +593,7 @@ export default function ModalPlayer({
               videoId={video.youtubeId}
               title={video.title}
               className="absolute inset-0 h-full w-full border-0"
+              onProgress={handleProgress}
             />
 
             <div

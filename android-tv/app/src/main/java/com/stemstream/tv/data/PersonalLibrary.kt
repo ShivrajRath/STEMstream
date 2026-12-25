@@ -35,7 +35,7 @@ class PersonalLibrary(context: Context) {
 
     fun isSaved(id: String): Boolean = id in savedIds
 
-    /** Playing a video files it under Watched for good. */
+    /** Watching at least half of a video files it under Watched for good. */
     fun markWatched(id: String) {
         if (isWatched(id)) return
         watchedIds = listOf(id) + watchedIds

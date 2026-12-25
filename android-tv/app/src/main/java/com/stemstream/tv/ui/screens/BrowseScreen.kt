@@ -104,7 +104,7 @@ fun BrowseScreen(
                     Text(
                         text = when {
                             savedView -> "My list · ${filtered.size} saved"
-                            watchedView -> "Watched · ${filtered.size} already played"
+                            watchedView -> "Watched · ${filtered.size} half-watched or more"
                             selectedCategory == null -> "Every video, filed by discipline."
                             else -> "${categoryShortName(selectedCategory)} · ${filtered.size} videos"
                         },
@@ -185,7 +185,7 @@ fun BrowseScreen(
                 Text(
                     text = when {
                         savedView -> "Open a video and choose My list to keep it here for later."
-                        watchedView -> "A video moves here as soon as you play it."
+                        watchedView -> "A video moves here once you have watched half of it."
                         else -> "Those videos are filed under Watched, not gone."
                     },
                     style = MaterialTheme.typography.bodyMedium,

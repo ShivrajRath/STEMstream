@@ -22,8 +22,8 @@ android {
         applicationId = "com.stemstream.tv"
         minSdk = 23
         targetSdk = 36
-        versionCode = 18
-        versionName = "1.3.0"
+        versionCode = 20
+        versionName = "1.4.1"
 
         // The published catalogue, refreshed on launch and every few minutes.
         // Override for a fork or a local test server with

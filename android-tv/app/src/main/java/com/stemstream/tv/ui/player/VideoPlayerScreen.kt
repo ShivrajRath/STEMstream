@@ -30,6 +30,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
@@ -85,6 +86,7 @@ import kotlinx.coroutines.delay
 @Composable
 fun VideoPlayerScreen(
     video: Video,
+    onWatched: () -> Unit,
     onClose: () -> Unit,
 ) {
     val context = LocalContext.current
@@ -99,6 +101,9 @@ fun VideoPlayerScreen(
     // True once the player reports a real duration, so the bar is never hidden
     // before a video has actually begun.
     var started by remember(video.id) { mutableStateOf(false) }
+    // Halfway through playback files the video under Watched, once per visit.
+    var watchReported by remember(video.id) { mutableStateOf(false) }
+    val currentOnWatched by rememberUpdatedState(onWatched)
     var progressLabel by remember { mutableStateOf("Connecting…") }
     var positionSeconds by remember { mutableStateOf(0) }
     var durationSeconds by remember { mutableStateOf(0) }
@@ -186,6 +191,10 @@ fun VideoPlayerScreen(
                         clock(position)
                     }
                     if (duration > 0) started = true
+                    if (!watchReported && duration > 0 && position * 2 >= duration) {
+                        watchReported = true
+                        currentOnWatched()
+                    }
                     positionSeconds = position
                     durationSeconds = duration
                     active = state == "playing" || state == "buffering"
