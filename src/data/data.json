@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-912",
+    "youtubeId": "l36Aa1Hf5Zg",
+    "title": "Gorgeous visual proof of Cayley's gorgeous formula",
+    "coreQuestion": "Why are there exactly n^(n-2) distinct labeled trees on n vertices?",
+    "channel": "Mathologer",
+    "category": "Math",
+    "difficulty": "Intermediate",
+    "duration": "28 min",
+    "concepts": [
+      "Cayley's formula",
+      "Spanning trees",
+      "Prüfer sequences",
+      "Bijective proof"
+    ],
+    "description": "Mathologer explores Arthur Cayley's celebrated theorem in combinatorics and graph theory for counting labeled trees. Through step-by-step visual transformations and bijective mappings, the video turns an otherwise daunting combinatorial counting problem into a transparent and intuitive visual proof.",
+    "takeaway": "Complex counting problems on graphs can be solved with astonishing simplicity by constructing a one-to-one visual correspondence between trees and simple sequences."
+  },
+  {
     "id": "stem-911",
     "youtubeId": "dmiHcM3XVXo",
     "title": "Why the tiny arms, T. rex?",
