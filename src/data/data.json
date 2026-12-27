@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-913",
+    "youtubeId": "lTlqnlOp7Zk",
+    "title": "So You're Wondering Where All the Aliens Are?",
+    "coreQuestion": "Why haven't we observed evidence of extraterrestrial civilizations despite the vast number of potentially habitable planets in our galaxy?",
+    "channel": "PBS Space Time",
+    "category": "Physics",
+    "difficulty": "Intermediate",
+    "duration": "16 min",
+    "concepts": [
+      "Fermi Paradox",
+      "Drake Equation",
+      "Great Filter",
+      "Technosignatures"
+    ],
+    "description": "PBS Space Time examines the resolution to the Fermi Paradox through the lens of modern astrophysics and statistical modeling. The video explores how spatial scale, temporal mismatches, and planetary evolution affect our ability to detect signs of advanced intelligence.",
+    "takeaway": "The lack of contact with alien civilizations highlights the severe physical constraints of interstellar communication and the likelihood of steep developmental hurdles in galactic evolution."
+  },
+  {
     "id": "stem-912",
     "youtubeId": "l36Aa1Hf5Zg",
     "title": "Gorgeous visual proof of Cayley's gorgeous formula",
