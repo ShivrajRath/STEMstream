@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-914",
+    "youtubeId": "plci6DZ0MbA",
+    "title": "This Star Is Infected With a Parasite",
+    "coreQuestion": "How can a compact stellar remnant act as a parasite on its companion star?",
+    "channel": "Astrum",
+    "category": "Space",
+    "difficulty": "Intermediate",
+    "duration": "14 min",
+    "concepts": [
+      "binary star systems",
+      "stellar mass transfer",
+      "accretion disks",
+      "compact objects"
+    ],
+    "description": "This video investigates exotic binary star systems where a dense remnant such as a white dwarf or neutron star siphons outer layers from a larger host star. It explains the physical mechanisms driving this mass transfer and how it reshapes the evolutionary outcome of both stellar bodies.",
+    "takeaway": "Gravitational interactions in close binary systems can create parasitic mass transfers that fundamentally alter how stars live and die."
+  },
+  {
     "id": "stem-913",
     "youtubeId": "lTlqnlOp7Zk",
     "title": "So You're Wondering Where All the Aliens Are?",
