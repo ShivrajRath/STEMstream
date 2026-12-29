@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-915",
+    "youtubeId": "TGdBCAXS3tw",
+    "title": "If you want to work in the AI space, learn more about language models #TEDTalks",
+    "coreQuestion": "Why are large language models fundamental to understanding and building modern artificial intelligence applications?",
+    "channel": "TED",
+    "category": "Emerging Technology",
+    "difficulty": "Foundational",
+    "duration": "12 min",
+    "concepts": [
+      "Large Language Models",
+      "Artificial Intelligence",
+      "Natural Language Processing",
+      "Machine Learning"
+    ],
+    "description": "This talk explains why understanding the core principles of language models is essential for anyone looking to enter the artificial intelligence field. It explores how natural language processing acts as the primary interface for next-generation computing technologies. The speaker provides actionable insights into how individuals can leverage these models to build practical AI applications.",
+    "takeaway": "Mastering the fundamentals of large language models is the key gateway to creating value and innovating in the emerging AI ecosystem."
+  },
+  {
     "id": "stem-914",
     "youtubeId": "plci6DZ0MbA",
     "title": "This Star Is Infected With a Parasite",
