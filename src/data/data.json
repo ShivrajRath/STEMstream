@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-916",
+    "youtubeId": "wXCV1rCd6rg",
+    "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
+    "coreQuestion": "How do interconnect architectures like PCIe, NVLink, and InfiniBand allow modern AI chips to communicate without creating performance bottlenecks?",
+    "channel": "Branch Education",
+    "category": "Engineering",
+    "difficulty": "Deep Dive",
+    "duration": "24 min",
+    "concepts": [
+      "PCI Express",
+      "NVLink",
+      "InfiniBand",
+      "Unified Bus"
+    ],
+    "description": "This video breaks down the complex physical and logical interconnects used to bridge GPUs, CPUs, and accelerators in massive AI supercomputing clusters. It highlights how signal integrity, protocol overhead, and bandwidth limitations govern the choice between internal host buses and high-speed fabric networks.",
+    "takeaway": "Scaling artificial intelligence workloads relies heavily on low-latency, high-bandwidth chip-to-chip interconnect topologies that prevent computational idling."
+  },
+  {
     "id": "stem-915",
     "youtubeId": "TGdBCAXS3tw",
     "title": "If you want to work in the AI space, learn more about language models #TEDTalks",
