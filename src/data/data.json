@@ -1,5 +1,23 @@
 [
   {
+    "id": "stem-917",
+    "youtubeId": "71h5lav3Gss",
+    "title": "Spots & Stripes - Numberphile",
+    "coreQuestion": "How can simple chemical diffusion equations explain the patterns of animal coats?",
+    "channel": "Numberphile",
+    "category": "Math",
+    "difficulty": "Intermediate",
+    "duration": "15 min",
+    "concepts": [
+      "Reaction-diffusion system",
+      "Turing patterns",
+      "Morphogenesis",
+      "Partial differential equations"
+    ],
+    "description": "The video explores Alan Turing's mathematical model of morphogenesis, showing how two interacting chemicals with different diffusion rates can spontaneously generate regular patterns. It demonstrates how these reaction-diffusion mechanisms dictate why animals can have spotted bodies with striped tails, but rarely the reverse. Through visual examples and mathematical intuition, it bridges biological form and partial differential equations.",
+    "takeaway": "Complex natural patterns like spots and stripes emerge spontaneously from the mathematical balance between chemical reaction rates and spatial diffusion."
+  },
+  {
     "id": "stem-916",
     "youtubeId": "wXCV1rCd6rg",
     "title": "PCIe, NVLink, InfiniBand, Unified Bus: How do AI Chips Connect?",
